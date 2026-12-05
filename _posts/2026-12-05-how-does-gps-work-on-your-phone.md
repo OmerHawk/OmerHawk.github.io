@@ -47,3 +47,4 @@ Every time you open a map on your phone, signals from space travel at the speed 
 3. [FAA: GPS, How It Works](https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/gps/howitworks)
 4. [European GNSS Service Centre: Test your devices' satellite navigation performance](https://www.gsc-europa.eu/news/test-your-devices-satellite-navigation-performance)
 5. [Rohde & Schwarz: GPS / A-GPS Technology](https://www.rohde-schwarz.com/us/technologies/satellite-navigation/gps-a-gps/gps-a-gps-technology/gps___a_gps_technology_55418.html)
+6. https://shiftdelete.net/gps-nedir-konum-takibi-nasil-yapiliyor?yorum_bas=10
