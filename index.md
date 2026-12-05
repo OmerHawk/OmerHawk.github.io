@@ -17,6 +17,21 @@ I focus on embedded systems, software development, and hardware design. I enjoy 
 
 ## Presentation Topic
 
-### Real-Time Telemetry & IoT Architecture in Formula 1
+Real-Time Telemetry & IoT Architecture in Formula 1
 
-Modern motorsport relies heavily on high-speed data acquisition and real-time processing to optimize race strategies and vehicle performance. This presentation explores how IoT infrastructure, sensor networks, and edge computing operate together under extreme environmental conditions in Formula 1.
+---
+### How Does GPS Work on Your Phone?
+
+Every time you open a map app, your phone talks to satellites thousands of kilometers away. This presentation explains how satellites, atomic clocks and trilateration help your phone find your location, and how A-GPS makes it faster.
+
+[Read my blog post about this topic →]({{ '/blog/' | relative_url }})
+
+---
+
+## Latest Blog Posts
+
+{% for post in site.posts limit:3 %}
+- [{{ post.title }}]({{ post.url | relative_url }}) ({{ post.date | date: "%d %B %Y" }})
+{% endfor %}
+
+[All posts →]({{ '/blog/' | relative_url }})
