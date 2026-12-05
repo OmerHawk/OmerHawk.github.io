@@ -4,3 +4,5 @@ description: Personal Website & Computer Engineering Portfolio
 
 header_pages:
   - blog.md
+
+show_excerpts: true
