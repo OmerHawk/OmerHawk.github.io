@@ -18,6 +18,7 @@ I focus on embedded systems, software development, and hardware design. I enjoy 
 ## Presentation Topic
 
 Real-Time Telemetry & IoT Architecture in Formula 1
+* 📄 [Presentation Slides (PDF)](./f1.pdf)
 
 ---
 ### How Does GPS Work on Your Phone?
