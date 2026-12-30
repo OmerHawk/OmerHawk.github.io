@@ -18,9 +18,11 @@ I focus on embedded systems, software development, and hardware design. I enjoy 
 ## Presentation Topic
 
 Real-Time Telemetry & IoT Architecture in Formula 1
-* 📄 [Presentation Slides (PDF)](./f1.pdf)
+
+- 📄 [Presentation Slides (PDF)](./f1.pdf)
 
 ---
+
 ### How Does GPS Work on Your Phone?
 
 Every time you open a map app, your phone talks to satellites thousands of kilometers away. This presentation explains how satellites, atomic clocks and trilateration help your phone find your location, and how A-GPS makes it faster.
@@ -34,5 +36,3 @@ Every time you open a map app, your phone talks to satellites thousands of kilom
 {% for post in site.posts limit:3 %}
 - [{{ post.title }}]({{ post.url | relative_url }}) ({{ post.date | date: "%d %B %Y" }})
 {% endfor %}
-
-
