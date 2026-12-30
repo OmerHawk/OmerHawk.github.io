@@ -35,4 +35,4 @@ Every time you open a map app, your phone talks to satellites thousands of kilom
 - [{{ post.title }}]({{ post.url | relative_url }}) ({{ post.date | date: "%d %B %Y" }})
 {% endfor %}
 
-[All posts →]({{ '/blog/' | relative_url }})
+
